@@ -1,0 +1,13 @@
+{
+  "args": [
+    "--mass",
+    "samples/demo_block.stl",
+    "--density",
+    "1.05",
+    "--infill",
+    "37.5"
+  ],
+  "setup": {},
+  "exit": 0,
+  "files": []
+}

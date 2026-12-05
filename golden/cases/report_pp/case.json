@@ -1,0 +1,10 @@
+{
+  "args": [
+    "--report"
+  ],
+  "setup": {},
+  "exit": 0,
+  "files": [
+    "out/report.md"
+  ]
+}

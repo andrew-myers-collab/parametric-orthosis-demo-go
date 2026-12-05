@@ -1,0 +1,9 @@
+{
+  "args": [
+    "--material",
+    "WOOD"
+  ],
+  "setup": {},
+  "exit": 2,
+  "files": []
+}

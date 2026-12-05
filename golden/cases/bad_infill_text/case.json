@@ -1,0 +1,9 @@
+{
+  "args": [
+    "--infill",
+    "abc"
+  ],
+  "setup": {},
+  "exit": 2,
+  "files": []
+}

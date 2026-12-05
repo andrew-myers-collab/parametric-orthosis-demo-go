@@ -1,0 +1,753 @@
+{
+  "sets": [
+    {
+      "name": "DEMO-S",
+      "derived": {
+        "ankle_z": 51.0,
+        "heel_depth": 50.6,
+        "ankle_depth": 40.8,
+        "forefoot_depth": 39.6,
+        "forefoot_y": 124.89999999999999,
+        "forefoot_shift": 5.28,
+        "calf_width": 75.58186254102921,
+        "calf_depth": 64.24458315987482,
+        "calf_z": 185,
+        "lean": 0.0,
+        "plate_end": 102.2,
+        "slot_z_top": 172.5,
+        "slot_z_bottom": 83.5,
+        "vent_pitch_x": 12,
+        "vent_z_lo": 79.0,
+        "vent_z_hi": 162.0
+      },
+      "bbox_min": [
+        -43.790931270514605,
+        -38.12229157993741,
+        -3.0
+      ],
+      "bbox_max": [
+        43.790931270514605,
+        102.2,
+        200
+      ]
+    },
+    {
+      "name": "DEMO-M",
+      "derived": {
+        "ankle_z": 72.0,
+        "heel_depth": 68.2,
+        "ankle_depth": 56.1,
+        "forefoot_depth": 54.0,
+        "forefoot_y": 178.9,
+        "forefoot_shift": 7.2,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": 0.0,
+        "plate_end": 145.9,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 107.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 101.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -65.90416650897711,
+        -57.14354153263055,
+        -3.5
+      ],
+      "bbox_max": [
+        65.90416650897711,
+        209.4,
+        320
+      ]
+    },
+    {
+      "name": "DEMO-L",
+      "derived": {
+        "ankle_z": 87.0,
+        "heel_depth": 81.4,
+        "ankle_depth": 68.0,
+        "forefoot_depth": 64.8,
+        "forefoot_y": 216.9,
+        "forefoot_shift": 8.64,
+        "calf_width": 140.85710746282717,
+        "calf_depth": 119.7285413434031,
+        "calf_z": 375,
+        "lean": 0.08748866352592401,
+        "plate_end": 176.8,
+        "slot_z_top": 356.0,
+        "slot_z_bottom": 126.0,
+        "vent_pitch_x": 16,
+        "vent_z_lo": 117.0,
+        "vent_z_hi": 350.0
+      },
+      "bbox_min": [
+        -79.92855373141359,
+        -45.2,
+        -4.5
+      ],
+      "bbox_max": [
+        79.92855373141359,
+        253.8,
+        390
+      ]
+    },
+    {
+      "name": "SWEEP-base",
+      "derived": {
+        "ankle_z": 72.0,
+        "heel_depth": 68.2,
+        "ankle_depth": 56.1,
+        "forefoot_depth": 54.0,
+        "forefoot_y": 178.9,
+        "forefoot_shift": 7.2,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": 0.0,
+        "plate_end": 145.9,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 107.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 101.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -65.90416650897711,
+        -57.14354153263055,
+        -3.5
+      ],
+      "bbox_max": [
+        65.90416650897711,
+        209.4,
+        320
+      ]
+    },
+    {
+      "name": "SWEEP-ankle_angle-m10",
+      "derived": {
+        "ankle_z": 72.0,
+        "heel_depth": 68.2,
+        "ankle_depth": 56.1,
+        "forefoot_depth": 54.0,
+        "forefoot_y": 178.9,
+        "forefoot_shift": 7.2,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": -0.17632698070846498,
+        "plate_end": 145.9,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 107.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 101.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -65.90416650897711,
+        -100.87263274832986,
+        -3.5
+      ],
+      "bbox_max": [
+        65.90416650897711,
+        209.4,
+        320
+      ]
+    },
+    {
+      "name": "SWEEP-ankle_angle-10",
+      "derived": {
+        "ankle_z": 72.0,
+        "heel_depth": 68.2,
+        "ankle_depth": 56.1,
+        "forefoot_depth": 54.0,
+        "forefoot_y": 178.9,
+        "forefoot_shift": 7.2,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": 0.17632698070846498,
+        "plate_end": 145.9,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 107.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 101.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -65.90416650897711,
+        -37.6,
+        -3.5
+      ],
+      "bbox_max": [
+        65.90416650897711,
+        209.4,
+        320
+      ]
+    },
+    {
+      "name": "SWEEP-rim_flare-0",
+      "derived": {
+        "ankle_z": 72.0,
+        "heel_depth": 68.2,
+        "ankle_depth": 56.1,
+        "forefoot_depth": 54.0,
+        "forefoot_y": 178.9,
+        "forefoot_shift": 7.2,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": 0.0,
+        "plate_end": 145.9,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 107.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 101.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -61.90416650897712,
+        -53.14354153263055,
+        -3.5
+      ],
+      "bbox_max": [
+        61.90416650897712,
+        209.4,
+        320
+      ]
+    },
+    {
+      "name": "SWEEP-rim_flare-8",
+      "derived": {
+        "ankle_z": 72.0,
+        "heel_depth": 68.2,
+        "ankle_depth": 56.1,
+        "forefoot_depth": 54.0,
+        "forefoot_y": 178.9,
+        "forefoot_shift": 7.2,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": 0.0,
+        "plate_end": 145.9,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 107.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 101.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -69.90416650897711,
+        -61.14354153263055,
+        -3.5
+      ],
+      "bbox_max": [
+        69.90416650897711,
+        209.4,
+        320
+      ]
+    },
+    {
+      "name": "SWEEP-vent_rows-0",
+      "derived": {
+        "ankle_z": 72.0,
+        "heel_depth": 68.2,
+        "ankle_depth": 56.1,
+        "forefoot_depth": 54.0,
+        "forefoot_y": 178.9,
+        "forefoot_shift": 7.2,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": 0.0,
+        "plate_end": 145.9,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 107.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 101.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -65.90416650897711,
+        -57.14354153263055,
+        -3.5
+      ],
+      "bbox_max": [
+        65.90416650897711,
+        209.4,
+        320
+      ]
+    },
+    {
+      "name": "SWEEP-vent_rows-4",
+      "derived": {
+        "ankle_z": 72.0,
+        "heel_depth": 68.2,
+        "ankle_depth": 56.1,
+        "forefoot_depth": 54.0,
+        "forefoot_y": 178.9,
+        "forefoot_shift": 7.2,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": 0.0,
+        "plate_end": 145.9,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 107.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 101.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -65.90416650897711,
+        -57.14354153263055,
+        -3.5
+      ],
+      "bbox_max": [
+        65.90416650897711,
+        209.4,
+        320
+      ]
+    },
+    {
+      "name": "SWEEP-foot_plate-three_quarter",
+      "derived": {
+        "ankle_z": 72.0,
+        "heel_depth": 68.2,
+        "ankle_depth": 56.1,
+        "forefoot_depth": 54.0,
+        "forefoot_y": 178.9,
+        "forefoot_shift": 7.2,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": 0.0,
+        "plate_end": 145.9,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 107.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 101.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -65.90416650897711,
+        -57.14354153263055,
+        -3.5
+      ],
+      "bbox_max": [
+        65.90416650897711,
+        145.9,
+        320
+      ]
+    },
+    {
+      "name": "SWEEP-side-left",
+      "derived": {
+        "ankle_z": 72.0,
+        "heel_depth": 68.2,
+        "ankle_depth": 56.1,
+        "forefoot_depth": 54.0,
+        "forefoot_y": 178.9,
+        "forefoot_shift": 7.2,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": 0.0,
+        "plate_end": 145.9,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 107.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 101.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -65.90416650897711,
+        -57.14354153263055,
+        -3.5
+      ],
+      "bbox_max": [
+        65.90416650897711,
+        209.4,
+        320
+      ]
+    },
+    {
+      "name": "SIZE-160",
+      "derived": {
+        "ankle_z": 48.0,
+        "heel_depth": 45.760000000000005,
+        "ankle_depth": 37.4,
+        "forefoot_depth": 36.0,
+        "forefoot_y": 119.12,
+        "forefoot_shift": 4.8,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": 0.0,
+        "plate_end": 97.12,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 83.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 77.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -65.90416650897711,
+        -57.14354153263055,
+        -3.5
+      ],
+      "bbox_max": [
+        65.90416650897711,
+        140.62,
+        320
+      ]
+    },
+    {
+      "name": "SIZE-180",
+      "derived": {
+        "ankle_z": 54.0,
+        "heel_depth": 51.480000000000004,
+        "ankle_depth": 42.074999999999996,
+        "forefoot_depth": 40.5,
+        "forefoot_y": 134.01,
+        "forefoot_shift": 5.4,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": 0.0,
+        "plate_end": 109.25999999999999,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 89.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 83.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -65.90416650897711,
+        -57.14354153263055,
+        -3.5
+      ],
+      "bbox_max": [
+        65.90416650897711,
+        157.76,
+        320
+      ]
+    },
+    {
+      "name": "SIZE-200",
+      "derived": {
+        "ankle_z": 60.0,
+        "heel_depth": 57.2,
+        "ankle_depth": 46.75,
+        "forefoot_depth": 45.0,
+        "forefoot_y": 148.9,
+        "forefoot_shift": 6.0,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": 0.0,
+        "plate_end": 121.4,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 95.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 89.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -65.90416650897711,
+        -57.14354153263055,
+        -3.5
+      ],
+      "bbox_max": [
+        65.90416650897711,
+        174.9,
+        320
+      ]
+    },
+    {
+      "name": "SIZE-220",
+      "derived": {
+        "ankle_z": 66.0,
+        "heel_depth": 62.92000000000001,
+        "ankle_depth": 51.425,
+        "forefoot_depth": 49.5,
+        "forefoot_y": 163.79,
+        "forefoot_shift": 6.6000000000000005,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": 0.0,
+        "plate_end": 133.54,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 101.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 95.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -65.90416650897711,
+        -57.14354153263055,
+        -3.5
+      ],
+      "bbox_max": [
+        65.90416650897711,
+        192.04,
+        320
+      ]
+    },
+    {
+      "name": "SIZE-240",
+      "derived": {
+        "ankle_z": 72.0,
+        "heel_depth": 68.64,
+        "ankle_depth": 56.1,
+        "forefoot_depth": 54.0,
+        "forefoot_y": 178.68,
+        "forefoot_shift": 7.2,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": 0.0,
+        "plate_end": 145.68,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 107.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 101.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -65.90416650897711,
+        -57.14354153263055,
+        -3.5
+      ],
+      "bbox_max": [
+        65.90416650897711,
+        209.18,
+        320
+      ]
+    },
+    {
+      "name": "SIZE-260",
+      "derived": {
+        "ankle_z": 78.0,
+        "heel_depth": 74.36,
+        "ankle_depth": 60.775,
+        "forefoot_depth": 58.5,
+        "forefoot_y": 193.57,
+        "forefoot_shift": 7.8,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": 0.0,
+        "plate_end": 157.82,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 113.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 107.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -65.90416650897711,
+        -57.14354153263055,
+        -3.5
+      ],
+      "bbox_max": [
+        65.90416650897711,
+        226.32,
+        320
+      ]
+    },
+    {
+      "name": "SIZE-280",
+      "derived": {
+        "ankle_z": 84.0,
+        "heel_depth": 80.08,
+        "ankle_depth": 65.45,
+        "forefoot_depth": 63.0,
+        "forefoot_y": 208.46,
+        "forefoot_shift": 8.4,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": 0.0,
+        "plate_end": 169.96,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 119.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 113.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -65.90416650897711,
+        -57.14354153263055,
+        -3.5
+      ],
+      "bbox_max": [
+        65.90416650897711,
+        243.46,
+        320
+      ]
+    },
+    {
+      "name": "DEMO-L+rim_round",
+      "params": {
+        "foot_length": 290,
+        "forefoot_width": 108,
+        "heel_width": 74,
+        "ankle_width": 80,
+        "calf_circumference": 410,
+        "shell_height": 390,
+        "wall_thickness": 4.5,
+        "trimline_height": 40,
+        "strap_slot_count": 3,
+        "strap_slot_width": 38,
+        "ankle_angle": 5,
+        "rim_flare": 5,
+        "edge_radius": 6,
+        "vent_rows": 4,
+        "vent_cols": 2,
+        "vent_diameter": 10,
+        "side": "right",
+        "foot_plate": "full",
+        "rim_round": 2
+      },
+      "derived": {
+        "ankle_z": 87.0,
+        "heel_depth": 81.4,
+        "ankle_depth": 68.0,
+        "forefoot_depth": 64.8,
+        "forefoot_y": 216.9,
+        "forefoot_shift": 8.64,
+        "calf_width": 140.85710746282717,
+        "calf_depth": 119.7285413434031,
+        "calf_z": 375,
+        "lean": 0.08748866352592401,
+        "plate_end": 176.8,
+        "slot_z_top": 356.0,
+        "slot_z_bottom": 126.0,
+        "vent_pitch_x": 16,
+        "vent_z_lo": 117.0,
+        "vent_z_hi": 350.0
+      },
+      "bbox_min": [
+        -79.92855373141359,
+        -45.2,
+        -4.5
+      ],
+      "bbox_max": [
+        79.92855373141359,
+        253.8,
+        390
+      ]
+    },
+    {
+      "name": "DEMO-S+toe_wall",
+      "params": {
+        "foot_length": 170,
+        "forefoot_width": 66,
+        "heel_width": 46,
+        "ankle_width": 48,
+        "calf_circumference": 220,
+        "shell_height": 200,
+        "wall_thickness": 3.0,
+        "trimline_height": 20,
+        "strap_slot_count": 1,
+        "strap_slot_width": 25,
+        "ankle_angle": 0,
+        "rim_flare": 3,
+        "edge_radius": 4,
+        "vent_rows": 2,
+        "vent_cols": 1,
+        "vent_diameter": 6,
+        "side": "left",
+        "foot_plate": "three_quarter",
+        "plate_end_wall": 8
+      },
+      "derived": {
+        "ankle_z": 51.0,
+        "heel_depth": 50.6,
+        "ankle_depth": 40.8,
+        "forefoot_depth": 39.6,
+        "forefoot_y": 124.89999999999999,
+        "forefoot_shift": 5.28,
+        "calf_width": 75.58186254102921,
+        "calf_depth": 64.24458315987482,
+        "calf_z": 185,
+        "lean": 0.0,
+        "plate_end": 102.2,
+        "slot_z_top": 172.5,
+        "slot_z_bottom": 83.5,
+        "vent_pitch_x": 12,
+        "vent_z_lo": 79.0,
+        "vent_z_hi": 162.0
+      },
+      "bbox_min": [
+        -43.790931270514605,
+        -38.12229157993741,
+        -3.0
+      ],
+      "bbox_max": [
+        43.790931270514605,
+        102.2,
+        200
+      ]
+    },
+    {
+      "name": "DEMO-M+lean-15",
+      "params": {
+        "foot_length": 240,
+        "forefoot_width": 90,
+        "heel_width": 62,
+        "ankle_width": 66,
+        "calf_circumference": 340,
+        "shell_height": 320,
+        "wall_thickness": 3.5,
+        "trimline_height": 30,
+        "strap_slot_count": 2,
+        "strap_slot_width": 30,
+        "ankle_angle": -15,
+        "rim_flare": 4,
+        "edge_radius": 5,
+        "vent_rows": 3,
+        "vent_cols": 2,
+        "vent_diameter": 8,
+        "side": "right",
+        "foot_plate": "full",
+        "rim_round": 2.5
+      },
+      "derived": {
+        "ankle_z": 72.0,
+        "heel_depth": 68.2,
+        "ankle_depth": 56.1,
+        "forefoot_depth": 54.0,
+        "forefoot_y": 178.9,
+        "forefoot_shift": 7.2,
+        "calf_width": 116.80833301795424,
+        "calf_depth": 99.2870830652611,
+        "calf_z": 305,
+        "lean": -0.2679491924311227,
+        "plate_end": 145.9,
+        "slot_z_top": 290.0,
+        "slot_z_bottom": 107.0,
+        "vent_pitch_x": 14,
+        "vent_z_lo": 101.0,
+        "vent_z_hi": 281.0
+      },
+      "bbox_min": [
+        -65.90416650897711,
+        -122.92506827447117,
+        -3.5
+      ],
+      "bbox_max": [
+        65.90416650897711,
+        209.4,
+        320
+      ]
+    }
+  ],
+  "common_camera": {
+    "presets": 1144,
+    "tiny_box": 100
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "args": [
+    "--size-table"
+  ],
+  "setup": {},
+  "exit": 0,
+  "files": [
+    "presets/size_presets.json"
+  ]
+}

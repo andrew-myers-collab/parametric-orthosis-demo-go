@@ -1,0 +1,6 @@
+Demo AFO shell generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+DEMO-M -> SWEEP-ankle_angle-10: 1 parameter(s) differ
+Parameters:
+  ankle_angle: 0 -> 10
+Derived values:
+  lean: 0.00 -> 0.18 (+0.18)

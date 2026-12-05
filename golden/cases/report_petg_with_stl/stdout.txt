@@ -1,0 +1,2 @@
+Demo AFO shell generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+Wrote out/report.md (3 presets, 21 parameter rows)

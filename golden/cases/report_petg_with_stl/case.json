@@ -1,0 +1,14 @@
+{
+  "args": [
+    "--report",
+    "--material",
+    "PETG"
+  ],
+  "setup": {
+    "out/DEMO-M.stl": "demo_block.stl"
+  },
+  "exit": 0,
+  "files": [
+    "out/report.md"
+  ]
+}

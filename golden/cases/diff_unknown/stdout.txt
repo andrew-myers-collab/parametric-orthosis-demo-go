@@ -1,0 +1,2 @@
+Demo AFO shell generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+Unknown parameter set: DEMO-XL. Known sets: DEMO-S, DEMO-M, DEMO-L, SWEEP-base, SWEEP-ankle_angle-m10, SWEEP-ankle_angle-10, SWEEP-rim_flare-0, SWEEP-rim_flare-8, SWEEP-vent_rows-0, SWEEP-vent_rows-4, SWEEP-foot_plate-three_quarter, SWEEP-side-left, SIZE-160, SIZE-180, SIZE-200, SIZE-220, SIZE-240, SIZE-260, SIZE-280

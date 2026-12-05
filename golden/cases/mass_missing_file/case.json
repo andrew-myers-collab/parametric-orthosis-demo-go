@@ -1,0 +1,9 @@
+{
+  "args": [
+    "--mass",
+    "samples/no_such.stl"
+  ],
+  "setup": {},
+  "exit": 2,
+  "files": []
+}

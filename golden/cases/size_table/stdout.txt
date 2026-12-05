@@ -1,0 +1,2 @@
+Demo AFO shell generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+Wrote presets/size_presets.json (7 size sets, all valid)

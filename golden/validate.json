@@ -1,0 +1,689 @@
+[
+  {
+    "name": "clean_demo_m",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 320,
+      "wall_thickness": 3.5,
+      "trimline_height": 30,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full"
+    },
+    "errors": []
+  },
+  {
+    "name": "clean_demo_s_with_options",
+    "params": {
+      "foot_length": 170,
+      "forefoot_width": 66,
+      "heel_width": 46,
+      "ankle_width": 48,
+      "calf_circumference": 220,
+      "shell_height": 200,
+      "wall_thickness": 3.0,
+      "trimline_height": 20,
+      "strap_slot_count": 1,
+      "strap_slot_width": 25,
+      "ankle_angle": 0,
+      "rim_flare": 3,
+      "edge_radius": 4,
+      "vent_rows": 2,
+      "vent_cols": 1,
+      "vent_diameter": 6,
+      "side": "left",
+      "foot_plate": "three_quarter",
+      "plate_end_wall": 8,
+      "rim_round": 2,
+      "strap_slot_offset": -8
+    },
+    "errors": []
+  },
+  {
+    "name": "foot_length_out_of_range",
+    "params": {
+      "foot_length": 500,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 320,
+      "wall_thickness": 3.5,
+      "trimline_height": 30,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full"
+    },
+    "errors": [
+      "foot_length: 500 is outside 120..320"
+    ]
+  },
+  {
+    "name": "float_out_of_range",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 320,
+      "wall_thickness": 6.5,
+      "trimline_height": 30,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full"
+    },
+    "errors": [
+      "wall_thickness: 6.5 is outside 2..6"
+    ]
+  },
+  {
+    "name": "missing_unknown_type",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 90,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 320,
+      "wall_thickness": "3",
+      "trimline_height": 30,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full",
+      "colour": 1
+    },
+    "errors": [
+      "colour: unknown parameter",
+      "heel_width: missing",
+      "wall_thickness: not a number ('3')"
+    ]
+  },
+  {
+    "name": "bool_and_null",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 320,
+      "wall_thickness": 3.5,
+      "trimline_height": 30,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": true,
+      "edge_radius": null,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full"
+    },
+    "errors": [
+      "rim_flare: not a number (True)",
+      "edge_radius: not a number (None)"
+    ]
+  },
+  {
+    "name": "slot_count_not_whole",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 320,
+      "wall_thickness": 3.5,
+      "trimline_height": 30,
+      "strap_slot_count": 1.5,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full"
+    },
+    "errors": [
+      "strap_slot_count: must be a whole number (1.5)"
+    ]
+  },
+  {
+    "name": "bad_choices",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 320,
+      "wall_thickness": 3.5,
+      "trimline_height": 30,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "up",
+      "foot_plate": 2
+    },
+    "errors": [
+      "side: must be one of right, left ('up')",
+      "foot_plate: must be one of full, three_quarter (2)"
+    ]
+  },
+  {
+    "name": "heel_wider_than_forefoot",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 80,
+      "heel_width": 90,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 320,
+      "wall_thickness": 3.5,
+      "trimline_height": 30,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full"
+    },
+    "errors": [
+      "heel_width must not exceed forefoot_width"
+    ]
+  },
+  {
+    "name": "calf_too_small",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 60,
+      "calf_circumference": 150,
+      "shell_height": 320,
+      "wall_thickness": 3.5,
+      "trimline_height": 30,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full"
+    },
+    "errors": [
+      "calf too small: calf width 51.5 must exceed ankle_width + 10"
+    ]
+  },
+  {
+    "name": "trimline_above_ankle",
+    "params": {
+      "foot_length": 150,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 320,
+      "wall_thickness": 3.5,
+      "trimline_height": 60,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full"
+    },
+    "errors": [
+      "trimline_height must be below the ankle height (45.0)",
+      "edge_radius does not fit between the trimline and the ankle"
+    ]
+  },
+  {
+    "name": "shell_too_short",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 120,
+      "wall_thickness": 3.5,
+      "trimline_height": 30,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full"
+    },
+    "errors": [
+      "shell_height must exceed ankle height + 50 (122.0)",
+      "strap slots do not fit between the ankle and the shell top",
+      "strap slots overlap: pitch -17.0 < slot width + 10",
+      "ventilation holes do not fit between the ankle and the rim"
+    ]
+  },
+  {
+    "name": "wall_too_thick_cannot_fire",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 60,
+      "heel_width": 40,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 320,
+      "wall_thickness": 6,
+      "trimline_height": 30,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full"
+    },
+    "errors": []
+  },
+  {
+    "name": "slots_do_not_fit",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 150,
+      "wall_thickness": 3.5,
+      "trimline_height": 30,
+      "strap_slot_count": 2,
+      "strap_slot_width": 50,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full"
+    },
+    "errors": [
+      "strap slots do not fit between the ankle and the shell top",
+      "strap slots overlap: pitch -7.0 < slot width + 10",
+      "ventilation rows overlap: pitch 5.0 < diameter + 5"
+    ]
+  },
+  {
+    "name": "slots_overlap",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 200,
+      "wall_thickness": 3.5,
+      "trimline_height": 30,
+      "strap_slot_count": 4,
+      "strap_slot_width": 50,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full"
+    },
+    "errors": [
+      "strap slots overlap: pitch 14.3 < slot width + 10"
+    ]
+  },
+  {
+    "name": "edge_radius_too_big",
+    "params": {
+      "foot_length": 130,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 320,
+      "wall_thickness": 3.5,
+      "trimline_height": 25,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 10,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full"
+    },
+    "errors": [
+      "edge_radius does not fit between the trimline and the ankle"
+    ]
+  },
+  {
+    "name": "plate_too_short",
+    "params": {
+      "foot_length": 120,
+      "forefoot_width": 80,
+      "heel_width": 80,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 320,
+      "wall_thickness": 3.5,
+      "trimline_height": 10,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 0,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "three_quarter"
+    },
+    "errors": [
+      "three_quarter foot plate is too short to hold the heel"
+    ]
+  },
+  {
+    "name": "lean_past_plate",
+    "params": {
+      "foot_length": 150,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 450,
+      "wall_thickness": 3.5,
+      "trimline_height": 30,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 15,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full"
+    },
+    "errors": [
+      "ankle_angle leans the leg past the end of the foot plate"
+    ]
+  },
+  {
+    "name": "vents_do_not_fit",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 125,
+      "wall_thickness": 3.5,
+      "trimline_height": 30,
+      "strap_slot_count": 0,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 12,
+      "side": "right",
+      "foot_plate": "full"
+    },
+    "errors": [
+      "ventilation holes do not fit between the ankle and the rim"
+    ]
+  },
+  {
+    "name": "vent_rows_overlap",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 170,
+      "wall_thickness": 3.5,
+      "trimline_height": 30,
+      "strap_slot_count": 1,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 4,
+      "vent_cols": 2,
+      "vent_diameter": 12,
+      "side": "right",
+      "foot_plate": "full"
+    },
+    "errors": [
+      "ventilation rows overlap: pitch 8.7 < diameter + 5"
+    ]
+  },
+  {
+    "name": "vent_pattern_too_wide",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 320,
+      "wall_thickness": 3.5,
+      "trimline_height": 30,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 4,
+      "vent_diameter": 12,
+      "side": "right",
+      "foot_plate": "full"
+    },
+    "errors": [
+      "ventilation pattern is too wide for the posterior leaf"
+    ]
+  },
+  {
+    "name": "toe_wall_too_high",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 320,
+      "wall_thickness": 3.5,
+      "trimline_height": 10,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full",
+      "plate_end_wall": 10
+    },
+    "errors": [
+      "plate_end_wall must be lower than trimline_height"
+    ]
+  },
+  {
+    "name": "rim_round_too_big",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 320,
+      "wall_thickness": 3,
+      "trimline_height": 30,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full",
+      "rim_round": 3
+    },
+    "errors": [
+      "rim_round must be less than wall_thickness"
+    ]
+  },
+  {
+    "name": "slot_offset_into_cut",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 320,
+      "wall_thickness": 3.5,
+      "trimline_height": 30,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full",
+      "strap_slot_offset": 10
+    },
+    "errors": [
+      "strap_slot_offset moves the slots into the anterior cut"
+    ]
+  },
+  {
+    "name": "slot_offset_past_back",
+    "params": {
+      "foot_length": 120,
+      "forefoot_width": 50,
+      "heel_width": 40,
+      "ankle_width": 40,
+      "calf_circumference": 150,
+      "shell_height": 320,
+      "wall_thickness": 3.5,
+      "trimline_height": 30,
+      "strap_slot_count": 2,
+      "strap_slot_width": 30,
+      "ankle_angle": 0,
+      "rim_flare": 4,
+      "edge_radius": 5,
+      "vent_rows": 3,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full",
+      "strap_slot_offset": -10
+    },
+    "errors": [
+      "edge_radius does not fit between the trimline and the ankle",
+      "strap_slot_offset moves the slots past the back of the leg cavity"
+    ]
+  },
+  {
+    "name": "edge_values_at_limits",
+    "params": {
+      "foot_length": 240,
+      "forefoot_width": 90,
+      "heel_width": 62,
+      "ankle_width": 66,
+      "calf_circumference": 340,
+      "shell_height": 320,
+      "wall_thickness": 3.5,
+      "trimline_height": 30,
+      "strap_slot_count": 0,
+      "strap_slot_width": 30,
+      "ankle_angle": -15,
+      "rim_flare": 0,
+      "edge_radius": 0,
+      "vent_rows": 0,
+      "vent_cols": 2,
+      "vent_diameter": 8,
+      "side": "right",
+      "foot_plate": "full",
+      "plate_end_wall": 0
+    },
+    "errors": []
+  }
+]

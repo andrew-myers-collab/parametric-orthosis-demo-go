@@ -1,0 +1,11 @@
+{
+  "args": [
+    "--sweep"
+  ],
+  "setup": {},
+  "exit": 0,
+  "files": [
+    "presets/afo_presets.json",
+    "presets/sweep_presets.json"
+  ]
+}

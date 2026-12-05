@@ -1,0 +1,13 @@
+{
+  "args": [
+    "--mass",
+    "samples/demo_wedge.stl",
+    "--infill",
+    "20",
+    "--shell-fraction",
+    "0.4"
+  ],
+  "setup": {},
+  "exit": 0,
+  "files": []
+}

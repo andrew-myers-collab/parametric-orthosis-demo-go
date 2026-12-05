@@ -1,0 +1,10 @@
+{
+  "args": [
+    "--diff",
+    "DEMO-M",
+    "SWEEP-ankle_angle-10"
+  ],
+  "setup": {},
+  "exit": 0,
+  "files": []
+}

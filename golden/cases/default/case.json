@@ -1,0 +1,8 @@
+{
+  "args": [],
+  "setup": {},
+  "exit": 0,
+  "files": [
+    "presets/afo_presets.json"
+  ]
+}

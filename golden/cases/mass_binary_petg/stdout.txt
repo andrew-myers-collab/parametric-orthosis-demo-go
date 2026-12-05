@@ -1,0 +1,2 @@
+Demo AFO shell generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+samples/demo_block.stl: 12 triangles, volume 60.0 cm3, mass 76 g (PETG, 1.27 g/cm3)

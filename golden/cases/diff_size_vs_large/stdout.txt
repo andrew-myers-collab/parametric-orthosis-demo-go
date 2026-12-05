@@ -1,0 +1,35 @@
+Demo AFO shell generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+SIZE-160 -> DEMO-L: 15 parameter(s) differ
+Parameters:
+  foot_length: 160 -> 290
+  forefoot_width: 60 -> 108
+  heel_width: 41.6 -> 74
+  ankle_width: 44 -> 80
+  calf_circumference: 340 -> 410
+  shell_height: 320 -> 390
+  wall_thickness: 3.5 -> 4.5
+  trimline_height: 30 -> 40
+  strap_slot_count: 2 -> 3
+  strap_slot_width: 30 -> 38
+  ankle_angle: 0 -> 5
+  rim_flare: 4 -> 5
+  edge_radius: 5 -> 6
+  vent_rows: 3 -> 4
+  vent_diameter: 8 -> 10
+Derived values:
+  ankle_z: 48.00 -> 87.00 (+39.00)
+  heel_depth: 45.76 -> 81.40 (+35.64)
+  ankle_depth: 37.40 -> 68.00 (+30.60)
+  forefoot_depth: 36.00 -> 64.80 (+28.80)
+  forefoot_y: 119.12 -> 216.90 (+97.78)
+  forefoot_shift: 4.80 -> 8.64 (+3.84)
+  calf_width: 116.81 -> 140.86 (+24.05)
+  calf_depth: 99.29 -> 119.73 (+20.44)
+  calf_z: 305.00 -> 375.00 (+70.00)
+  lean: 0.00 -> 0.09 (+0.09)
+  plate_end: 97.12 -> 176.80 (+79.68)
+  slot_z_top: 290.00 -> 356.00 (+66.00)
+  slot_z_bottom: 83.00 -> 126.00 (+43.00)
+  vent_pitch_x: 14.00 -> 16.00 (+2.00)
+  vent_z_lo: 77.00 -> 117.00 (+40.00)
+  vent_z_hi: 281.00 -> 350.00 (+69.00)

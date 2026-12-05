@@ -1,0 +1,2 @@
+Demo AFO shell generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+samples/empty.stl: 0 triangles, volume 0.0 cm3, mass 0 g (PP, 0.90 g/cm3)

@@ -1,0 +1,7 @@
+Demo AFO shell generator. DEMONSTRATION ONLY - not a medical device, not for patient use.
+Wrote presets/afo_presets.json (3 synthetic presets, all valid)
+  DEMO-S: calf width 75.6 mm, ankle z 51 mm, expected envelope 88 x 140 x 203 mm
+  DEMO-M: calf width 116.8 mm, ankle z 72 mm, expected envelope 132 x 267 x 324 mm
+  DEMO-L: calf width 140.9 mm, ankle z 87 mm, expected envelope 160 x 299 x 394 mm
+OpenSCAD was not found on this computer. No PNG or STL was rendered.
+Install OpenSCAD or set the OPENSCAD variable to its path, then run this again.

@@ -1,0 +1,11 @@
+{
+  "args": [
+    "--mass",
+    "samples/demo_block.stl",
+    "--material",
+    "PETG"
+  ],
+  "setup": {},
+  "exit": 0,
+  "files": []
+}

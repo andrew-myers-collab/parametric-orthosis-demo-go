@@ -1,5 +1,7 @@
 # Parametric orthosis demo (Go port)
 
+[![ci](https://github.com/andrew-myers-collab/parametric-orthosis-demo-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/parametric-orthosis-demo-go/actions/workflows/ci.yml)
+
 > **Demonstration only. This is not a medical device. Do not use it for patient care, fitting or fabrication.**
 > The geometry is a teaching simplification built from general public knowledge. It has no clinical validation.
 
